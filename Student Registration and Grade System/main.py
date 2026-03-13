@@ -1,12 +1,13 @@
 # Initial list of students
 students = {
-    "Carlos Sainz": {"Mathematics": 5},
-    "Lando Norris": {"Physics": 5},
-    "George Russell": {"Chemistry":5 }
+    "Carlos Sainz": {},
+    "Lando Norris": {},
+    "George Russell": {}
     }
+
+courses = ["Mathematics", "Physics", "Chemistry", "Biology", "History", "Geography", "Language", "English"]
 
 # Function to add students
 def register_student():
-    name = input("Enter the student's name: ")
+    name = input("\nEnter the student's name: ")
     students[name] = {}
-
